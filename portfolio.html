@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+        integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">My Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link active" aria-current="page" href="portfolio.html">Portfolio</a>
+                    <a class="nav-link" href="service.html">Service</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- page title -->
+    <section class="page-title text-center bg-dark text-white py-5">
+        <div class="container ">
+            <h1 class="fw-bold display-5">Portfolio Details</h1>
+            <p class="lead">Personal &amp; Professional Information</p>
+        </div>
+    </section>
+
+
+    <!-- personal info -->
+
+
+    <section class="personal-information">
+        <div class="container">
+            <div class="mb-5 text-center">
+                <div class="mb-4">
+                    <img src="image/01.jpg" alt="Profile Image" class="rounded-circle img-fluid shadow"
+                        style="width: 150px; height: 150px; object-fit: cover;">
+                </div>
+                <h2 class="section-title fw-bold py-3">Personal Information</h2>
+                <div class="row text-center">
+                    <div class="col-lg-6">
+                        <p><strong>Name:</strong> Kazi Jaberul Islam Nafi</p>
+                        <p><strong>Age:</strong> 24</p>
+                        <p><strong>Nationality:</strong> Bangladeshi</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <p><strong>Phone:</strong> 01768632516</p>
+                        <p><strong>Email:</strong> nafi.islam.60@gmail.com</p>
+                        <p><strong>Address:</strong> Dhaka, Bangladesh</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="educational-info">
+        <div class="container">
+            <div class="mb-5">
+                <h2 class="section-title text-bold text-center py-5">Education Information</h2>
+
+                <table class="table table-bordered table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Degree</th>
+                            <th>Institute</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Bsc in CSE</td>
+                            <td>United International University</td>
+                            <td>2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>HSC</td>
+                            <td>Shaheed Police Smrity College</td>
+                            <td>2020</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    <section class="skill">
+        <div class="container">
+            <div class="mb-5 text-center py-5">
+                <h2 class="section-title text-center py-5">Special Skill</h2>
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+                        <label class="fw-bold">Frontend Development</label>
+                        <div class="progress">
+                            <div class="progress-bar bg-dark" style="width:92%">92%</div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="fw-bold">UI/UX Design</label>
+                        <div class="progress">
+                            <div class="progress-bar bg-dark" style="width:85%">85%</div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="fw-bold">Responsive Website</label>
+                        <div class="progress">
+                            <div class="progress-bar bg-dark" style="width:90%">90%</div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="fw-bold">SEO Optimization</label>
+                        <div class="progress">
+                            <div class="progress-bar bg-dark" style="width:80%">80%</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- certificate -->
+    <div class="container py-5">
+        <h2 class="text-center mb-4">Training & Certifications</h2>
+
+        <div class="row g-4">
+
+            <!-- Item 1 -->
+            <div class="col-md-4">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5>Web Development</h5>
+                        <p>XYZ Institute</p>
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal1">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="col-md-4">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5>Graphic Design</h5>
+                        <p>ABC Institute</p>
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal2">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="col-md-4">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5>Digital Marketing</h5>
+                        <p>Online Platform</p>
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal3">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Modal 1 -->
+    <div class="modal fade" id="modal1" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Web Development</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p><strong>Institute:</strong> XYZ Institute</p>
+                    <p><strong>Year:</strong> 2022</p>
+                    <img src="image/ct1.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class=" modal fade" id="modal2" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Graphic Design</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p><strong>Institute:</strong> ABC Institute</p>
+                    <p><strong>Year:</strong> 2023</p>
+                    <img src="image/ct2.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal fade" id="modal3" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Digital Marketing</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p><strong>Institute:</strong> Online Platform</p>
+                    <p><strong>Year:</strong> 2021</p>
+                    <img src="image/ct1.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- working experience -->
+
+
+    <!-- Working Experience -->
+    <div class="container py-5">
+        <h2 class="text-center mb-5">Working Experience</h2>
+
+        <div class="row g-4">
+
+            <!-- Job 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="card-title">Frontend Developer</h5>
+                        <h6 class="text-muted">ABC Company</h6>
+                        <p class="text-muted">2023 - Present</p>
+                        <ul class="small">
+                            <li>Develop responsive websites using Bootstrap</li>
+                            <li>Improve UI/UX design</li>
+                            <li>Fix bugs and optimize performance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="card-title">Graphic Designer</h5>
+                        <h6 class="text-muted">XYZ Studio</h6>
+                        <p class="text-muted">2022 - 2023</p>
+                        <ul class="small">
+                            <li>Create logos and branding design</li>
+                            <li>Design social media content</li>
+                            <li>Work with clients</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="card-title">Digital Marketer</h5>
+                        <h6 class="text-muted">Online Agency</h6>
+                        <p class="text-muted">2021 - 2022</p>
+                        <ul class="small">
+                            <li>Manage Facebook & Google Ads</li>
+                            <li>SEO optimization</li>
+                            <li>Analyze marketing data</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- footer -->
+
+
+
+    <footer class="bg-black text-white text-center text-lg-start mt-5">
+        <div class="container p-3">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <h5 class="text-uppercase">Kazi Jaberul Islam Nafi</h5>
+                </div>
+
+                <!-- Right -->
+                <div class="col-lg-6 col-md-12 mb-4 text-lg-end">
+                    <h5 class="text-uppercase">Current Time</h5>
+                    <p id="liveDateTime"></p>
+                </div>
+
+            </div>
+        </div>
+        <div class="text-center p-3 border-top border-secondary">
+            © 2026 All Rights Reserved
+        </div>
+    </footer>
+    <script>
+        function updateDateTime() {
+            const now = new Date();
+
+            const options = {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            };
+
+            const date = now.toLocaleDateString(undefined, options);
+            const time = now.toLocaleTimeString();
+
+            document.getElementById("liveDateTime").innerHTML = date + " | " + time;
+        }
+        setInterval(updateDateTime, 1000);
+        updateDateTime();
+    </script>
+
+
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"
+        integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
+</html>
